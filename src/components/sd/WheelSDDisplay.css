@@ -1,0 +1,62 @@
+.wheel-sd {
+  --sd-bg: #000000;
+  --sd-green: #00ff00;
+  --sd-white: #ffffff;
+  --sd-cyan: #00ffff;
+  --sd-amber: #ff8000;
+  font-family: 'B612 Mono', 'B612', ui-monospace, monospace;
+  background: var(--sd-bg);
+  color: var(--sd-green);
+}
+
+.wheel-sd svg text {
+  font-family: 'B612 Mono', 'B612', ui-monospace, monospace;
+}
+
+.wheel-sd .sd-arc {
+  stroke: var(--sd-white);
+  fill: none;
+}
+
+.wheel-sd .sd-label-w {
+  fill: var(--sd-white);
+}
+
+.wheel-sd .sd-val-green {
+  fill: var(--sd-green);
+}
+
+.wheel-sd .sd-val-amber {
+  fill: var(--sd-amber);
+}
+
+.wheel-sd .sd-unit-cyan {
+  fill: var(--sd-cyan);
+}
+
+.wheel-sd .sd-line-green {
+  stroke: var(--sd-green);
+}
+
+.wheel-sd .sd-invalid {
+  fill: var(--sd-amber);
+}
+
+.wheel-sd .wh-gear-strk {
+  stroke-width: 2.2;
+  fill: none;
+}
+
+.wheel-sd .wh-gear-strk--ok {
+  stroke: #00ff00;
+}
+
+.wheel-sd .wh-gear-strk--warn {
+  stroke: #ff8000;
+}
+
+.wheel-sd .wh-door-on {
+  fill: #00ff00;
+  font-size: 7px;
+  font-weight: 700;
+}

@@ -1,0 +1,48 @@
+.apu-sd {
+  --sd-bg: #000000;
+  --sd-green: #00ff00;
+  --sd-white: #ffffff;
+  --sd-cyan: #00ffff;
+  --sd-amber: #ff8000;
+  --sd-red: #ff3333;
+  font-family: 'B612 Mono', 'B612', ui-monospace, monospace;
+  background: var(--sd-bg);
+  color: var(--sd-green);
+}
+
+.apu-sd svg text {
+  font-family: 'B612 Mono', 'B612', ui-monospace, monospace;
+}
+
+.apu-sd .sd-arc {
+  stroke: var(--sd-white);
+  fill: none;
+}
+
+.apu-sd .sd-label-w {
+  fill: var(--sd-white);
+}
+
+.apu-sd .sd-val-green {
+  fill: var(--sd-green);
+}
+
+.apu-sd .sd-val-amber {
+  fill: var(--sd-amber);
+}
+
+.apu-sd .sd-unit-cyan {
+  fill: var(--sd-cyan);
+}
+
+.apu-sd .sd-line-green {
+  stroke: var(--sd-green);
+}
+
+.apu-sd .sd-limit-red {
+  stroke: var(--sd-red);
+}
+
+.apu-sd .sd-invalid {
+  fill: var(--sd-amber);
+}

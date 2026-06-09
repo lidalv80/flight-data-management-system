@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>SD 参考图</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: #0a0a0a;
+        color: #a3a3a3;
+        font-family: ui-sans-serif, system-ui, sans-serif;
+        padding: 14px 16px 24px;
+        min-height: 100vh;
+      }
+      h1 {
+        font-size: 14px;
+        font-weight: 600;
+        color: #e5e5e5;
+        margin: 0 0 6px;
+      }
+      p {
+        font-size: 12px;
+        margin: 0 0 14px;
+        line-height: 1.45;
+      }
+      code {
+        font-size: 11px;
+        color: #d4d4d4;
+      }
+      .img-wrap {
+        background: #000;
+        border: 1px solid #262626;
+        border-radius: 4px;
+        padding: 8px;
+        max-width: 560px;
+        margin: 0 auto;
+      }
+      img {
+        display: block;
+        width: 100%;
+        height: auto;
+        vertical-align: middle;
+      }
+    </style>
+  </head>
+  <body>
+    <h1 id="ref-title">SD 参考图</h1>
+    <p id="ref-desc">
+      将本窗口与主界面中的 SD 矢量页<strong>左右并排</strong>对齐对比。<br />
+      文件：<code id="ref-path">public/sd/</code>
+    </p>
+    <div class="img-wrap">
+      <img id="ref-img" src="/sd/bleed.png" width="520" height="600" alt="SD 参考图" />
+    </div>
+    <script>
+      (function () {
+        var ALLOWED = {
+          'engine.png': 1,
+          'bleed.png': 1,
+          'cab_press.png': 1,
+          'elec.png': 1,
+          'hyd.png': 1,
+          'fuel.png': 1,
+          'apu.png': 1,
+          'cond.png': 1,
+          'door_oxy.png': 1,
+          'wheel.png': 1,
+          'f_ctl.png': 1,
+        }
+        var p = new URLSearchParams(location.search)
+        var file = (p.get('file') || 'bleed.png').trim().toLowerCase()
+        if (!ALLOWED[file]) file = 'bleed.png'
+        var title = (p.get('title') || 'SD').trim() || 'SD'
+        document.title = title + ' — 参考图'
+        document.getElementById('ref-title').textContent = title + ' 参考图'
+        document.getElementById('ref-path').textContent = 'public/sd/' + file
+        var img = document.getElementById('ref-img')
+        img.src = '/sd/' + file
+        img.alt = title + ' SD 参考图'
+      })()
+    </script>
+  </body>
+</html>

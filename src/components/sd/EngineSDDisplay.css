@@ -1,0 +1,84 @@
+/**
+ * ECAM ENGINE 页：黑底 / 白标签与弧线 / 绿数值与指针 / 青单位 / 琥珀限位与无效数据
+ */
+.engine-sd {
+  --sd-bg: #000000;
+  --sd-green: #00ff00;
+  --sd-white: #ffffff;
+  --sd-cyan: #00ffff;
+  --sd-amber: #ff8000;
+  --sd-red: #ff3333;
+  --sd-line: var(--sd-green);
+  font-family: 'B612 Mono', 'B612', ui-monospace, monospace;
+  background-color: var(--sd-bg);
+  color: var(--sd-green);
+}
+
+.engine-sd svg text {
+  font-family: 'B612 Mono', 'B612', ui-monospace, monospace;
+}
+
+.engine-sd .sd-arc {
+  stroke: var(--sd-white);
+  fill: none;
+}
+
+.engine-sd .sd-tank-fill {
+  stroke: var(--sd-line);
+  fill: color-mix(in srgb, var(--sd-line) 12%, transparent);
+}
+
+.engine-sd .sd-label-w {
+  fill: var(--sd-white);
+}
+
+.engine-sd .sd-val-green {
+  fill: var(--sd-green);
+}
+
+.engine-sd .sd-val-amber {
+  fill: var(--sd-amber);
+}
+
+.engine-sd .sd-val-red {
+  fill: var(--sd-red);
+}
+
+.engine-sd .sd-unit-cyan {
+  fill: var(--sd-cyan);
+}
+
+.engine-sd .sd-mark-amber {
+  stroke: var(--sd-amber);
+}
+
+.engine-sd .sd-arc-endcap {
+  stroke: var(--sd-white);
+}
+
+.engine-sd .sd-arc-zone-hi {
+  stroke: var(--sd-green);
+}
+
+.engine-sd .sd-invalid {
+  fill: var(--sd-amber);
+}
+
+.engine-sd .sd-needle {
+  stroke: var(--sd-green);
+}
+
+.engine-sd .sd-needle-red {
+  stroke: var(--sd-red);
+}
+
+@keyframes sd-blink-anim {
+  50%,
+  100% {
+    opacity: 0.25;
+  }
+}
+
+.engine-sd .sd-blink {
+  animation: sd-blink-anim 1s steps(2, end) infinite;
+}

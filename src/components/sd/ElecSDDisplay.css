@@ -1,0 +1,50 @@
+.elec-sd {
+  --sd-bg: #000000;
+  --sd-green: #00ff00;
+  --sd-white: #ffffff;
+  --sd-cyan: #00ffff;
+  --sd-amber: #ff8000;
+  --sd-bus: #5a5a5a;
+  font-family: 'B612 Mono', 'B612', ui-monospace, monospace;
+  background: var(--sd-bg);
+  color: var(--sd-green);
+}
+
+.elec-sd svg text {
+  font-family: 'B612 Mono', 'B612', ui-monospace, monospace;
+}
+
+.elec-sd .sd-arc {
+  stroke: var(--sd-white);
+  fill: none;
+}
+
+.elec-sd .sd-label-w {
+  fill: var(--sd-white);
+}
+
+.elec-sd .sd-val-green {
+  fill: var(--sd-green);
+}
+
+.elec-sd .sd-val-amber {
+  fill: var(--sd-amber);
+}
+
+.elec-sd .sd-unit-cyan {
+  fill: var(--sd-cyan);
+}
+
+.elec-sd .sd-line-green {
+  stroke: var(--sd-green);
+}
+
+.elec-sd .sd-busbar {
+  fill: var(--sd-bus);
+  stroke: var(--sd-white);
+  stroke-width: 1;
+}
+
+.elec-sd .sd-invalid {
+  fill: var(--sd-amber);
+}

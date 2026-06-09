@@ -1,0 +1,84 @@
+.bleed-sd {
+  --sd-bg: #000000;
+  --sd-green: #00ff00;
+  --sd-white: #ffffff;
+  --sd-cyan: #00ffff;
+  --sd-amber: #ff8000;
+  font-family: 'B612 Mono', 'B612', ui-monospace, monospace;
+  background: var(--sd-bg);
+  color: var(--sd-green);
+}
+
+.bleed-sd svg text {
+  font-family: 'B612 Mono', 'B612', ui-monospace, monospace;
+}
+
+.bleed-sd .sd-arc {
+  stroke: #ffffff;
+  fill: none;
+}
+
+.bleed-sd .sd-label-w {
+  fill: #ffffff;
+}
+
+.bleed-sd .sd-val-green {
+  fill: #00ff00;
+}
+
+.bleed-sd .sd-val-amber {
+  fill: #ff8000;
+}
+
+.bleed-sd .sd-unit-cyan {
+  fill: #00ffff;
+}
+
+.bleed-sd .sd-line-green {
+  stroke: #00ff00;
+}
+
+.bleed-sd .sd-needle {
+  stroke: #00ff00;
+}
+
+.bleed-sd .sd-invalid {
+  fill: #ff8000;
+}
+
+.bleed-sd .bleed-gauge-frame,
+.bleed-sd .bleed-iph-frame,
+.bleed-sd .bleed-ram-frame,
+.bleed-sd .bleed-gnd-frame {
+  stroke: #00ff00;
+}
+
+/* 预冷：偏细字重，避免与参考图差异过大 */
+.bleed-sd .bleed-precool-line {
+  font-family: system-ui, 'Segoe UI', sans-serif;
+  font-weight: 400;
+}
+
+.bleed-sd .bleed-dial-label {
+  font-weight: 400;
+}
+
+/* RAM AIR：无衬线，避免小字号下 AIR 易被读成 ATR */
+.bleed-sd .bleed-ram-air-label {
+  font-family: system-ui, 'Segoe UI', 'Helvetica Neue', sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+}
+
+.bleed-sd .bleed-mid-readout-box {
+  stroke: #8a8a8a;
+}
+
+.bleed-sd .bleed-mid-readout-text {
+  font-weight: 500;
+}
+
+.bleed-sd .bleed-footer-grid {
+  stroke: #525252;
+  stroke-width: 0.75;
+}

@@ -1,0 +1,1476 @@
+{
+  "instruments": [
+    {
+      "name": "SD-APU",
+      "params": [
+        {
+          "paramEn": "APU page",
+          "paramCn": "辅助动力装置页面"
+        },
+        {
+          "paramEn": "APU GEN LINE CNTOR",
+          "paramCn": "APU发电机线性连接器"
+        },
+        {
+          "paramEn": "APU MASTER SW P/B OFF",
+          "paramCn": "APU主点门按钮关断"
+        },
+        {
+          "paramEn": "FUEL APU FIRE VALVE FC",
+          "paramCn": "APU火警活门完全关闭"
+        },
+        {
+          "paramEn": "FUEL APU FIRE VALVE F0",
+          "paramCn": "APU火警活门完全打开"
+        },
+        {
+          "paramEn": "APU FUEL NO LOW PRESSURE",
+          "paramCn": "APU燃油未低压"
+        },
+        {
+          "paramEn": "APU AIR INTAKE FLAP NFO",
+          "paramCn": "APU进气折流板未完全打开"
+        },
+        {
+          "paramEn": "APU AIR INTAKE FLAP NFC",
+          "paramCn": "APU进气折流板未完全关闭"
+        },
+        {
+          "paramEn": "APU NOT AVAILABLE",
+          "paramCn": "APU不可用"
+        },
+        {
+          "paramEn": "APU OIL LOW LEVEL",
+          "paramCn": "APU低滑油量"
+        },
+        {
+          "paramEn": "NO MAIN ENGINE START",
+          "paramCn": "发动机起动"
+        },
+        {
+          "paramEn": "APU EGT",
+          "paramCn": "辅助动力装置排气温度"
+        },
+        {
+          "paramEn": "APU SPEED (NA)",
+          "paramCn": "辅助动力装置速度"
+        },
+        {
+          "paramEn": "APU OIL TEMPERATURE",
+          "paramCn": "APU滑油温度"
+        }
+      ]
+    },
+    {
+      "name": "SD-发动机",
+      "params": [
+        {
+          "paramEn": "ENG1 FF DISCREPANCY",
+          "paramCn": "发动机1 燃油流量不一致信息"
+        },
+        {
+          "paramEn": "ENG2 FF DISCREPANCY",
+          "paramCn": "发动机2 燃油流量不一致信息"
+        },
+        {
+          "paramEn": "Throttle lever angle Eng 1",
+          "paramCn": "发动机1 油门杆角度"
+        },
+        {
+          "paramEn": "Throttle lever angle Eng 2",
+          "paramCn": "发动机2 油门杆角度"
+        },
+        {
+          "paramEn": "Fuel flow Eng 1",
+          "paramCn": "发动机1 燃油流量"
+        },
+        {
+          "paramEn": "Fuel flow Eng 2",
+          "paramCn": "发动机2 燃油流量"
+        },
+        {
+          "paramEn": "Fuel used engine",
+          "paramCn": "发动机使用燃油"
+        },
+        {
+          "paramEn": "Eng 1 reverser unlocked",
+          "paramCn": "发动机1 反推开锁"
+        },
+        {
+          "paramEn": "Eng 2 reverser unlocked",
+          "paramCn": "发动机2 反推开锁"
+        },
+        {
+          "paramEn": "Eng 1 reverser fully deployed",
+          "paramCn": "发动机1 反推完全展开"
+        },
+        {
+          "paramEn": "ECU/EEC 1 channel B in CTL",
+          "paramCn": "发动机控制组件/电子发动机计算机1 通道B控制中"
+        },
+        {
+          "paramEn": "ECU/EEC 2 channel B in CTL",
+          "paramCn": "发动机控制组件/电子发动机计算机2 通道B控制中"
+        },
+        {
+          "paramEn": "ATS INSTINCTIVE DISCONNECT",
+          "paramCn": "油门杆上的快速断开按钮，用于飞行员在紧急或需要快速接管推力时，一键解除自动油门"
+        },
+        {
+          "paramEn": "N1 limit Eng 1",
+          "paramCn": "发动机1 低压转子转速限制"
+        },
+        {
+          "paramEn": "N1 limit Eng 2",
+          "paramCn": "发动机2 低压转子转速限制"
+        },
+        {
+          "paramEn": "N1 command Eng 1",
+          "paramCn": "发动机1 低压转子转速指令"
+        },
+        {
+          "paramEn": "N1 command Eng 2",
+          "paramCn": "发动机2 低压转子转速指令"
+        },
+        {
+          "paramEn": "N1 maximum Engine 1",
+          "paramCn": "发动机1 最大低压转子转速"
+        },
+        {
+          "paramEn": "N1 maximum Engine 2",
+          "paramCn": "发动机2 最大低压转子转速"
+        },
+        {
+          "paramEn": "N2 actual Eng 1",
+          "paramCn": "发动机1 高压转子转速实际值"
+        },
+        {
+          "paramEn": "N2 actual Eng 2",
+          "paramCn": "发动机2 高压转子转速实际值"
+        },
+        {
+          "paramEn": "EGT Eng 1",
+          "paramCn": "发动机1 排气温度"
+        },
+        {
+          "paramEn": "EGT Eng 2",
+          "paramCn": "发动机2 排气温度"
+        },
+        {
+          "paramEn": "N1 actual Eng 1",
+          "paramCn": "发动机1 低压转子转速实际值"
+        },
+        {
+          "paramEn": "N1 actual Eng 2",
+          "paramCn": "发动机2 低压转子转速实际值"
+        },
+        {
+          "paramEn": "ROP max reverse",
+          "paramCn": "冲出跑道保护最大反推力"
+        },
+        {
+          "paramEn": "ENG1  OIL FILTER CLOGGED",
+          "paramCn": "发动机1 滑油滤堵塞"
+        },
+        {
+          "paramEn": "ENG1  FUEL FILTER CLOGGED",
+          "paramCn": "发动机1 燃油滤堵塞"
+        },
+        {
+          "paramEn": "ENG2  OIL FILTER CLOGGED",
+          "paramCn": "发动机2 滑油滤堵塞"
+        },
+        {
+          "paramEn": "ENG2  FUEL FILTER CLOGGED",
+          "paramCn": "发动机2 燃油滤堵塞"
+        },
+        {
+          "paramEn": "Eng 1 anti ice P/B off",
+          "paramCn": "发动机1防冰按钮关"
+        },
+        {
+          "paramEn": "Eng 2 anti ice P/B off",
+          "paramCn": "发动机2防冰按钮关"
+        },
+        {
+          "paramEn": "Wing anti ice P/B off",
+          "paramCn": "大翼防冰按钮关"
+        },
+        {
+          "paramEn": "Wing anti ice system on",
+          "paramCn": "大翼防冰系统接通"
+        },
+        {
+          "paramEn": "ENG2 BLEED ABNORMAL PRESSURE",
+          "paramCn": "2发引气压力异常"
+        },
+        {
+          "paramEn": "ENG1 BLEED ABNORMAL PRESSURE",
+          "paramCn": "1发引气压力异常"
+        },
+        {
+          "paramEn": "Eng 2 starter valve not closed",
+          "paramCn": "2发起动机活门未关闭"
+        },
+        {
+          "paramEn": "Eng 1 starter valve not closed",
+          "paramCn": "1发起动机活门未关闭"
+        },
+        {
+          "paramEn": "Oil quantity Eng 2",
+          "paramCn": "发动机2滑油量"
+        },
+        {
+          "paramEn": "Oil quantity Eng 1",
+          "paramCn": "发动机1滑油量"
+        },
+        {
+          "paramEn": "N1 vibration Eng 1",
+          "paramCn": "发动机1 低压转子振动"
+        },
+        {
+          "paramEn": "N1 vibration Eng 2",
+          "paramCn": "发动机2 低压转子振动"
+        },
+        {
+          "paramEn": "N2 vibration Eng 1",
+          "paramCn": "发动机1 高压转子振动"
+        },
+        {
+          "paramEn": "N2 vibration Eng 2",
+          "paramCn": "发动机2 高压转子振动"
+        },
+        {
+          "paramEn": "Oil temperature Eng 1",
+          "paramCn": "发动机1 滑油温度"
+        },
+        {
+          "paramEn": "Oil temperature Eng 2",
+          "paramCn": "发动机2 滑油温度"
+        },
+        {
+          "paramEn": "Oil pressure Eng 2",
+          "paramCn": "发动机2 滑油压力"
+        },
+        {
+          "paramEn": "Oil pressure Eng 1",
+          "paramCn": "发动机1 滑油压力"
+        },
+        {
+          "paramEn": "ENG1  NACELLE TEMPERATURE",
+          "paramCn": "发动机1 吊舱温度"
+        },
+        {
+          "paramEn": "ENG2  NACELLE TEMPERATURE",
+          "paramCn": "发动机2 吊舱温度"
+        },
+        {
+          "paramEn": "N2 actual Engine 1",
+          "paramCn": "发动机1 高压转子实际转速（以%表示）"
+        },
+        {
+          "paramEn": "N2 actual Engine 2",
+          "paramCn": "发动机2 高压转子实际转速（以%表示）"
+        },
+        {
+          "paramEn": "N1 actual Engine 1",
+          "paramCn": "发动机1 低压转子实际转速（以%表示）"
+        },
+        {
+          "paramEn": "N1 actual Engine 2",
+          "paramCn": "发动机2 低压转子实际转速（以%表示）"
+        },
+        {
+          "paramEn": "FLEX T/0 LIMIT MODE SELECTED",
+          "paramCn": "灵活起飞限制模式选定"
+        },
+        {
+          "paramEn": "K3 NACELLE ANTI-ICE ON",
+          "paramCn": "吊舱防冰开"
+        },
+        {
+          "paramEn": "AUTO THRUST ACTIVE",
+          "paramCn": "自动推力模式激活"
+        }
+      ]
+    },
+    {
+      "name": "SD-常用",
+      "params": [
+        {
+          "paramEn": "A/C gross weight",
+          "paramCn": "A/C Gross Weight（Gross Weight，GW，飞机总重，又称 All-Up Weight，AUW）是飞机在任意时刻（地面或飞行中）的总重量，包含机身、燃油、机组、旅客、行李与货物等所有载荷，是动态值，受燃油消耗、空中放油或加油影响，核心用于确保运行在结构与性能限制内。"
+        },
+        {
+          "paramEn": "Total air temperature",
+          "paramCn": "大气总温"
+        },
+        {
+          "paramEn": "BODY NORMAL ACCELERATION",
+          "paramCn": "机身正常加速度"
+        },
+        {
+          "paramEn": "Normal acceleration",
+          "paramCn": "正常加速度"
+        }
+      ]
+    },
+    {
+      "name": "SD-座舱压力",
+      "params": [
+        {
+          "paramEn": "LDG ELEV SELECTOR AUTO",
+          "paramCn": "着陆标高自动选择"
+        },
+        {
+          "paramEn": "Cabin differential pressure",
+          "paramCn": "客舱压差"
+        },
+        {
+          "paramEn": "CABIN V/S",
+          "paramCn": "客舱垂直速度(门页面也有显示)"
+        },
+        {
+          "paramEn": "Cabin altitude",
+          "paramCn": "客舱高度"
+        },
+        {
+          "paramEn": "CABIN PRESSURE",
+          "paramCn": "客舱压力"
+        },
+        {
+          "paramEn": "Outflow valve position",
+          "paramCn": "外流活门位置"
+        }
+      ]
+    },
+    {
+      "name": "SD-引气",
+      "params": [
+        {
+          "paramEn": "PACK1 FLOW CTL VALVE NOT FC",
+          "paramCn": "空调组件1流量控制活门未完全关闭"
+        },
+        {
+          "paramEn": "PACK2 FLOW CTL VALVE",
+          "paramCn": "空调组件2流量控制活门"
+        },
+        {
+          "paramEn": "APU bleed valve open",
+          "paramCn": "APU引气活门打开"
+        },
+        {
+          "paramEn": "APU BLEED VALVE CLOSED",
+          "paramCn": "APU引气活门关闭"
+        },
+        {
+          "paramEn": "APU bleed P/B off",
+          "paramCn": "APU引气电门关闭"
+        },
+        {
+          "paramEn": "APU BLEED VALVE POSITION",
+          "paramCn": "APU引气活门位置"
+        },
+        {
+          "paramEn": "CROSS FEED VALVE POSITION",
+          "paramCn": "交输引气活门位置"
+        },
+        {
+          "paramEn": "XFEED VALVE SELECTOR SHUT",
+          "paramCn": "交输引气活门关闭"
+        },
+        {
+          "paramEn": "XFEED VALVE SELECTOR OPEN",
+          "paramCn": "交输引气活门打开"
+        },
+        {
+          "paramEn": "ENG2 PRESS REG VALVE DISAGREE",
+          "paramCn": "2发压力调节活门不一致信息"
+        },
+        {
+          "paramEn": "HPV 2 fault",
+          "paramCn": "2发高压活门故障"
+        },
+        {
+          "paramEn": "ENG1 PRESS REG VALVE DISAGREE",
+          "paramCn": "1发压力调节活门不一致信息"
+        },
+        {
+          "paramEn": "HPV 1 fault",
+          "paramCn": "1发高压活门故障"
+        },
+        {
+          "paramEn": "Eng 2 HPV not fully closed",
+          "paramCn": "2发高压活门未完全关闭"
+        },
+        {
+          "paramEn": "Eng 2 PRV not fully closed",
+          "paramCn": "2发引气压力调节活门未完全关闭"
+        },
+        {
+          "paramEn": "ENG2 PRECOOLER INTLET PR N",
+          "paramCn": "2发预冷器进口压力"
+        },
+        {
+          "paramEn": "Eng 1 HPV not fully closed",
+          "paramCn": "1发高压活门未完全关闭"
+        },
+        {
+          "paramEn": "Eng 1 PRV not fully closed",
+          "paramCn": "1发引气压力调节活门未完全关闭"
+        },
+        {
+          "paramEn": "ENG1 PRECOOLER INTLET PR N",
+          "paramCn": "1发预冷器进口压力"
+        },
+        {
+          "paramEn": "PACK2 OUTLET TEMP",
+          "paramCn": "空调组件2出口温度"
+        },
+        {
+          "paramEn": "PACK1 OUTLET TEMP",
+          "paramCn": "空调组件1出口温度"
+        },
+        {
+          "paramEn": "PACK2 FLOW",
+          "paramCn": "空调组件2流量"
+        },
+        {
+          "paramEn": "PACK1 FLOW",
+          "paramCn": "空调组件1流量"
+        },
+        {
+          "paramEn": "PACK2 RAM AIR INLET DOOR POS",
+          "paramCn": "2号空调组件冲压进口门位置"
+        },
+        {
+          "paramEn": "PACK1 RAM AIR INLET DOOR POS",
+          "paramCn": "1号空调组件冲压进口门位置"
+        },
+        {
+          "paramEn": "Eng 2 precool outlet temp",
+          "paramCn": "发动机2 预冷器出口温度"
+        },
+        {
+          "paramEn": "ng 1 precool outlet temp",
+          "paramCn": "发动机1 预冷器出口温度"
+        },
+        {
+          "paramEn": "APU BLEED PRESS",
+          "paramCn": "APU引气压力"
+        }
+      ]
+    },
+    {
+      "name": "SD-液压",
+      "params": [
+        {
+          "paramEn": "GREEN FIRE VALVE FC",
+          "paramCn": "液压绿系统火警活门完全关闭"
+        },
+        {
+          "paramEn": "GREEN RSVR LOW LEVEL",
+          "paramCn": "液压绿系统储油箱低油面"
+        },
+        {
+          "paramEn": "GREEN RSVR OVERHEAT",
+          "paramCn": "液压绿系统储油箱过热"
+        },
+        {
+          "paramEn": "GREEN RSVR LOW AIR PRESSURE",
+          "paramCn": "液压绿系统储油箱低气压"
+        },
+        {
+          "paramEn": "GREEN ENG PUMP LOW PRESSURE",
+          "paramCn": "液压绿系统发动机泵低压"
+        },
+        {
+          "paramEn": "GREEN ENG PUMP P/B OFF",
+          "paramCn": "液压绿系统发动机泵按钮断开"
+        },
+        {
+          "paramEn": "PTU P/B OFF",
+          "paramCn": "动力传输组件按钮断开"
+        },
+        {
+          "paramEn": "RAT NOT FULLY STOWED",
+          "paramCn": "冲压空气涡轮未完全收好"
+        },
+        {
+          "paramEn": "YELLOW FIRE VALVE FC",
+          "paramCn": "液压黄系统火警活门完全关闭"
+        },
+        {
+          "paramEn": "YELLOW RSVR LOW LEVEL",
+          "paramCn": "液压黄系统储油箱低油面"
+        },
+        {
+          "paramEn": "YELLOW RSVR OVERHEAT",
+          "paramCn": "液压黄系统储油箱过热"
+        },
+        {
+          "paramEn": "YELLOW RSVR LO AIR PRESS",
+          "paramCn": "液压黄系统储油箱低气压"
+        },
+        {
+          "paramEn": "YELLOW ENG PUMP LOW PRESSURE",
+          "paramCn": "液压黄系统发动机泵低压"
+        },
+        {
+          "paramEn": "YELLOW ENG PUMP P/B OFF",
+          "paramCn": "液压黄系统发动机泵按钮断开"
+        },
+        {
+          "paramEn": "YELLOW ELEC PUMP P/B ON",
+          "paramCn": "液压黄系统电动泵按钮接通"
+        },
+        {
+          "paramEn": "YELLOW ELEC PUMP ON",
+          "paramCn": "液压黄系统电动泵接通"
+        },
+        {
+          "paramEn": "YELLOW ELEC PUMP OVERHEAT",
+          "paramCn": "液压黄系统电动泵过热"
+        },
+        {
+          "paramEn": "BLUE RSVR LOW LEVEL",
+          "paramCn": "液压蓝系统储油箱低油面"
+        },
+        {
+          "paramEn": "BLUE RSVR OVERHEAT",
+          "paramCn": "液压蓝系统储油箱过热"
+        },
+        {
+          "paramEn": "BLUE RSVR LOW AIR PRESSURE",
+          "paramCn": "液压蓝系统储油箱低气压"
+        },
+        {
+          "paramEn": "BLUE ELEC PUMP LOW PRESSURE",
+          "paramCn": "液压蓝系统电动泵低压"
+        },
+        {
+          "paramEn": "BLUE ELEC PUMP P/B OFF",
+          "paramCn": "液压蓝系统电动泵按钮断开"
+        },
+        {
+          "paramEn": "RAT PRESSURE STOWING NO LO PR",
+          "paramCn": "冲压空气未处于低压状态"
+        },
+        {
+          "paramEn": "BLUE ELEC PUMP ON",
+          "paramCn": "液压蓝系统电动泵接通"
+        },
+        {
+          "paramEn": "BLUE ELEC PUMP OVERHEAT",
+          "paramCn": "液压蓝系统电动泵过热"
+        },
+        {
+          "paramEn": "GREEN ENG PUMP CTL ON",
+          "paramCn": "发动机绿液压泵控制接通"
+        },
+        {
+          "paramEn": "PTU VALVE CTL ON",
+          "paramCn": "动力传输组件活门控制接通"
+        },
+        {
+          "paramEn": "GREEN RSVR TEMPERATURE",
+          "paramCn": "液压绿系统储油箱温度"
+        },
+        {
+          "paramEn": "YELLOW RSVR TEMPERATURE",
+          "paramCn": "液压黄系统储油箱温度"
+        },
+        {
+          "paramEn": "BLUE RSVR TEMPERATURE",
+          "paramCn": "液压蓝系统储油箱温度"
+        },
+        {
+          "paramEn": "GREEN RSVR QTY",
+          "paramCn": "液压绿系统储油箱油量"
+        },
+        {
+          "paramEn": "YELLOW RSVR QTY",
+          "paramCn": "液压黄系统储油箱油量"
+        },
+        {
+          "paramEn": "BLUE RSVR QTY",
+          "paramCn": "液压蓝系统储油箱油量"
+        },
+        {
+          "paramEn": "HYDRAULIC BLUE AIR RSVR PRESS",
+          "paramCn": "液压蓝系统储油箱空气压力"
+        },
+        {
+          "paramEn": "Green hydraulic pressure",
+          "paramCn": "液压绿系统压力"
+        },
+        {
+          "paramEn": "Yellow hydraulic pressure",
+          "paramCn": "液压黄系统压力"
+        },
+        {
+          "paramEn": "Blue hydraulic pressure",
+          "paramCn": "液压蓝系统压力"
+        }
+      ]
+    },
+    {
+      "name": "SD-燃油",
+      "params": [
+        {
+          "paramEn": "Eng 1 fuel metering valve demand",
+          "paramCn": "发动机1 燃油计量活门指令"
+        },
+        {
+          "paramEn": "Eng 2 fuel metering valve demand",
+          "paramCn": "发动机2 燃油计量活门指令"
+        },
+        {
+          "paramEn": "Fuel quantity left outer cell",
+          "paramCn": "左外侧燃油量"
+        },
+        {
+          "paramEn": "Fuel quantity right outer cell",
+          "paramCn": "右外侧燃油量"
+        },
+        {
+          "paramEn": "Fuel quantity left inner cell",
+          "paramCn": "左内侧油箱燃油量"
+        },
+        {
+          "paramEn": "Fuel quantity center tank",
+          "paramCn": "中央油箱燃油量"
+        },
+        {
+          "paramEn": "Fuel quantity right inner cell",
+          "paramCn": "右内侧油箱燃油量"
+        },
+        {
+          "paramEn": "LH TK PUMP1  LOW PRESSURE",
+          "paramCn": "左大翼油箱泵1低压力"
+        },
+        {
+          "paramEn": "LH TK PUMP2  LOW PRESSURE",
+          "paramCn": "左大翼油箱泵2低压力"
+        },
+        {
+          "paramEn": "RH TK PUMP1  LOW PRESSURE",
+          "paramCn": "右大翼油箱泵1低压力"
+        },
+        {
+          "paramEn": "RH TK PUMP2  LOW PRESSURE",
+          "paramCn": "右大翼油箱泵2低压力"
+        },
+        {
+          "paramEn": "ACT TRANSFER PUMP P/B ON",
+          "paramCn": "附加油箱传输泵按钮处于接通位"
+        },
+        {
+          "paramEn": "ACT TRANSFER PUMP LO PRESS",
+          "paramCn": "附加油箱传输泵低压力"
+        },
+        {
+          "paramEn": "ACT TRANSFER VALVE OPEN",
+          "paramCn": "附加油箱传输活门打开"
+        },
+        {
+          "paramEn": "CTR TK PUMP2 CNTOR ON",
+          "paramCn": "中央油箱燃油泵2连接器接通"
+        },
+        {
+          "paramEn": "RH CTR TK LOW LEVEL",
+          "paramCn": "右侧中央油箱低油量"
+        },
+        {
+          "paramEn": "CTR TK PUMP2 LOW PRESSURE",
+          "paramCn": "中央油箱燃油泵2低压力"
+        },
+        {
+          "paramEn": "CTR TK PUMP2 AUTO SHUT OFF REQ",
+          "paramCn": "中央油箱燃油泵2自动关断"
+        },
+        {
+          "paramEn": "CTR TK PUMP2 P/B ON",
+          "paramCn": "中央油箱燃油泵2按钮接通"
+        },
+        {
+          "paramEn": "LH TK PUMP1 CNTOR ON",
+          "paramCn": "左大翼燃油泵1连接器接通"
+        },
+        {
+          "paramEn": "LH TK PUMP2 CNTOR ON",
+          "paramCn": "左大翼燃油泵2连接器接通"
+        },
+        {
+          "paramEn": "RH TK PUMP1 CNTOR ON",
+          "paramCn": "右大翼燃油泵1连接器接通"
+        },
+        {
+          "paramEn": "RH TK PUMP2 CNTOR ON",
+          "paramCn": "右大翼燃油泵2连接器接通"
+        },
+        {
+          "paramEn": "CTR TK PUMP1 CNTOR ON",
+          "paramCn": "中央油箱燃油泵2连接器接通"
+        },
+        {
+          "paramEn": "LH CTR TK LOW LEVEL",
+          "paramCn": "右侧中央油箱低油量"
+        },
+        {
+          "paramEn": "CTR TK PUMP1 LOW PRESSURE",
+          "paramCn": "中央油箱燃油泵2低压力"
+        },
+        {
+          "paramEn": "CTR TK PUMP1 AUTO SHUT OFF REQ",
+          "paramCn": "中央油箱燃油泵2自动关断"
+        },
+        {
+          "paramEn": "CTR TK MODE SEL P/B MAN",
+          "paramCn": "中央油箱模式选择按钮处于人工位"
+        },
+        {
+          "paramEn": "FUEL XFEED VALVE P/B ON",
+          "paramCn": "燃油交输活门按钮接通"
+        },
+        {
+          "paramEn": "FUEL XFEED VALVE FO",
+          "paramCn": "燃油交输活门完全打开"
+        },
+        {
+          "paramEn": "FUEL XFEED VALVE FC",
+          "paramCn": "燃油交输活门完全关闭"
+        },
+        {
+          "paramEn": "CTR TK PUMP1 P/B ON",
+          "paramCn": "中央油箱燃油泵1按钮接通"
+        },
+        {
+          "paramEn": "CTR XFR CTL VALVE 1 NFC",
+          "paramCn": "中央油箱传输控制活门1未完全关闭"
+        },
+        {
+          "paramEn": "CTR XFR CTL VALVE 1 NFO",
+          "paramCn": "中央油箱传输控制活门1未完全打开"
+        }
+      ]
+    },
+    {
+      "name": "SD-电源",
+      "params": [
+        {
+          "paramEn": "IDG RISE",
+          "paramCn": "整体驱动发电机温升"
+        },
+        {
+          "paramEn": "AC ESS SHED BUS ON",
+          "paramCn": "交流应急卸载汇流条接通"
+        },
+        {
+          "paramEn": "ESS TRU CNTOR",
+          "paramCn": "主变压器整流器单元接触器"
+        },
+        {
+          "paramEn": "AC ESS bus on",
+          "paramCn": "交流应急汇流条接通"
+        },
+        {
+          "paramEn": "DC BAT / DC ESS SHED CNTOR",
+          "paramCn": "直流电瓶/直流卸载汇流条连接器"
+        },
+        {
+          "paramEn": "AC 1 / AC ESS CNTOR",
+          "paramCn": "1#交流连接器"
+        },
+        {
+          "paramEn": "TRU 1 CNTOR",
+          "paramCn": "1#变压整流器组件连接器"
+        },
+        {
+          "paramEn": "DC 1 / DC ESS CNTOR",
+          "paramCn": "1#直流连接器"
+        },
+        {
+          "paramEn": "BAT 1 CNTOR",
+          "paramCn": "1#电瓶连接器"
+        },
+        {
+          "paramEn": "AC 1 bus on",
+          "paramCn": "1#交流汇流条接通"
+        },
+        {
+          "paramEn": "DC BAT / DC ESS CNTOR",
+          "paramCn": "直流电瓶/直流主汇流条连接器"
+        },
+        {
+          "paramEn": "BAT 1 P/B OFF",
+          "paramCn": "1#电瓶按钮关断"
+        },
+        {
+          "paramEn": "AC 2 / AC ESS CNTOR",
+          "paramCn": "2#交流连接器"
+        },
+        {
+          "paramEn": "TRU 2 CNTOR",
+          "paramCn": "2#变压整流器组件连接器"
+        },
+        {
+          "paramEn": "DC 2 / DC ESS CNTOR",
+          "paramCn": "2#直流连接器"
+        },
+        {
+          "paramEn": "BAT 2 CNTOR",
+          "paramCn": "2#电瓶连接器"
+        },
+        {
+          "paramEn": "AC 2 bus on",
+          "paramCn": "2#交流汇流条接通"
+        },
+        {
+          "paramEn": "BAT 2 P/B OFF",
+          "paramCn": "2#电瓶按钮关断"
+        },
+        {
+          "paramEn": "EXT PWR LINE CNTOR",
+          "paramCn": "外部电源线性连接器"
+        },
+        {
+          "paramEn": "GALLEY SHED P/B OFF",
+          "paramCn": "厨房卸载按钮关断"
+        },
+        {
+          "paramEn": "DC 1 bus on",
+          "paramCn": "1#直流汇流条接通"
+        },
+        {
+          "paramEn": "DC 2 bus on",
+          "paramCn": "2#直流汇流条接通"
+        },
+        {
+          "paramEn": "MAIN GALLEY SHED",
+          "paramCn": "主厨房电源卸载"
+        },
+        {
+          "paramEn": "DC ESS bus on",
+          "paramCn": "直流应急汇流条接通"
+        },
+        {
+          "paramEn": "GEN1 FAULT",
+          "paramCn": "1号发电机故障"
+        },
+        {
+          "paramEn": "IDG1 DISCONNECTED",
+          "paramCn": "1号发电机断开"
+        },
+        {
+          "paramEn": "IDG1 DISC P/B OFF",
+          "paramCn": "1号发电机断开按钮关闭"
+        },
+        {
+          "paramEn": "IDG1 OIL LOW PRESSURE",
+          "paramCn": "1号发电机滑油低压力"
+        },
+        {
+          "paramEn": "GEN1 P/B OFF",
+          "paramCn": "1号发电机按钮关断"
+        },
+        {
+          "paramEn": "GEN2 FAULT",
+          "paramCn": "2号发电机故障"
+        },
+        {
+          "paramEn": "IDG2 DISCONNECTED",
+          "paramCn": "2号发电机断开"
+        },
+        {
+          "paramEn": "IDG2 DISC P/B OFF",
+          "paramCn": "2号发电机断开按钮关闭"
+        },
+        {
+          "paramEn": "IDG2 OIL LOW PRESSURE",
+          "paramCn": "2号发电机滑油低压力"
+        },
+        {
+          "paramEn": "GEN2 P/B OFF",
+          "paramCn": "2号发电机按钮关断"
+        },
+        {
+          "paramEn": "APU GEN P/B OFF",
+          "paramCn": "APU发电机关断按钮"
+        },
+        {
+          "paramEn": "EXT PWR NOT AVAILABLE",
+          "paramCn": "外接电源不可用"
+        },
+        {
+          "paramEn": "EXT PWR OFF",
+          "paramCn": "外接电源关断"
+        },
+        {
+          "paramEn": "GEN1 FREQUENCY",
+          "paramCn": "1号发电机频率"
+        },
+        {
+          "paramEn": "GEN2 FREQUENCY",
+          "paramCn": "2号发电机频率"
+        },
+        {
+          "paramEn": "APU GEN FREQUENCY",
+          "paramCn": "APU发电机频率"
+        },
+        {
+          "paramEn": "EXT PWR FREQUENCY",
+          "paramCn": "外接电源频率"
+        },
+        {
+          "paramEn": "EMERG. GEN. FREQUENCY",
+          "paramCn": "应急发电机频率"
+        },
+        {
+          "paramEn": "GEN1 VOLTAGE",
+          "paramCn": "1号发电机电压"
+        },
+        {
+          "paramEn": "GEN2 VOLTAGE",
+          "paramCn": "2号发电机电压"
+        },
+        {
+          "paramEn": "APU GEN VOLTAGE",
+          "paramCn": "APU发电机电压"
+        },
+        {
+          "paramEn": "EXT PWR VOLTAGE",
+          "paramCn": "外接电源电压"
+        },
+        {
+          "paramEn": "EMERG. GEN. VOLTAGE",
+          "paramCn": "应急发电机电压"
+        },
+        {
+          "paramEn": "GEN1 LOAD",
+          "paramCn": "1号发电机负载"
+        },
+        {
+          "paramEn": "GEN2 LOAD",
+          "paramCn": "2号发电机负载"
+        },
+        {
+          "paramEn": "APU GEN LOAD",
+          "paramCn": "APU发电机负载"
+        },
+        {
+          "paramEn": "TRU1 CURRENT",
+          "paramCn": "1#变压整流器电流"
+        },
+        {
+          "paramEn": "TRU2 CURRENT",
+          "paramCn": "2#变压整流器电流"
+        },
+        {
+          "paramEn": "ESS TRU CURRENT",
+          "paramCn": "主变压器整流器单元电流"
+        },
+        {
+          "paramEn": "BAT1 CURRENT",
+          "paramCn": "1#电瓶电流"
+        },
+        {
+          "paramEn": "BAT2 CURRENT",
+          "paramCn": "2#电瓶电流"
+        },
+        {
+          "paramEn": "TRU1 VOLTAGE",
+          "paramCn": "1#变压整流器电压"
+        },
+        {
+          "paramEn": "TRU2 VOLTAGE",
+          "paramCn": "2#变压整流器电压"
+        },
+        {
+          "paramEn": "ESS TRU VOLTAGE",
+          "paramCn": "变压整流器主汇流条电压"
+        },
+        {
+          "paramEn": "BAT1 VOLTAGE",
+          "paramCn": "1#电瓶电压"
+        },
+        {
+          "paramEn": "BAT2 VOLTAGE",
+          "paramCn": "2#电瓶电压"
+        },
+        {
+          "paramEn": "IDG1 INLET TEMP",
+          "paramCn": "整体驱动发电机1进口温度"
+        },
+        {
+          "paramEn": "IDG2 INLET TEMP",
+          "paramCn": "整体驱动发电机2进口温度"
+        },
+        {
+          "paramEn": "IDG1 OUTLET TEMP",
+          "paramCn": "整体驱动发电机1出口温度"
+        },
+        {
+          "paramEn": "IDG2 OUTLET TEMP",
+          "paramCn": "整体驱动发电机2出口温度"
+        }
+      ]
+    },
+    {
+      "name": "SD-空调",
+      "params": [
+        {
+          "paramEn": "PACK1 P/B OFF",
+          "paramCn": "空调组件1按钮关闭"
+        },
+        {
+          "paramEn": "PACK2 P/B OFF",
+          "paramCn": "空调组件2按钮关闭"
+        },
+        {
+          "paramEn": "EMERG RAM AIR VALVE FO",
+          "paramCn": "应急冲压空气活门完全打开"
+        },
+        {
+          "paramEn": "EMERG RAM AIR VALVE FC",
+          "paramCn": "应急冲压空气活门完全关闭"
+        },
+        {
+          "paramEn": "RAM AIR P/B ON",
+          "paramCn": "冲压空气按钮接通"
+        },
+        {
+          "paramEn": "CAB RECIRCULATION FANS P/B OFF",
+          "paramCn": "客舱再循环风扇按钮关断"
+        },
+        {
+          "paramEn": "PACK1 VALVE DISAGREE",
+          "paramCn": "空调组件1控制活门不一致信息"
+        },
+        {
+          "paramEn": "PACK2  VALVE DISAGREE",
+          "paramCn": "空调组件2控制活门不一致信息"
+        },
+        {
+          "paramEn": "RECIRCULATION FAN LH FAULT",
+          "paramCn": "左侧再循环风扇故障"
+        },
+        {
+          "paramEn": "RECIRCULATION FAN RH FAULT",
+          "paramCn": "右侧再循环风扇故障"
+        },
+        {
+          "paramEn": "PACK2 BYPASS VALVE POS",
+          "paramCn": "组件2旁通活门位置"
+        },
+        {
+          "paramEn": "PACK1 BYPASS VALVE POS",
+          "paramCn": "组件1旁通活门位置"
+        },
+        {
+          "paramEn": "PACK2 COMPR OUTLET TEMP",
+          "paramCn": "空调组件2压气机出口温度"
+        },
+        {
+          "paramEn": "PACK1 COMPR OUTLET TEMP",
+          "paramCn": "空调组件1压气机出口温度"
+        },
+        {
+          "paramEn": "PACK2 RAM AIR OUTL DOOR POS",
+          "paramCn": "2号空调组件冲压出口门位置"
+        },
+        {
+          "paramEn": "PACK1 RAM AIR OUTL DOOR POS",
+          "paramCn": "1号空调组件冲压出口门位置"
+        },
+        {
+          "paramEn": "FWD CABIN COMPT TEMPERATURE",
+          "paramCn": "前舱区域温度"
+        },
+        {
+          "paramEn": "CKPT DUCT TEMPERATURE",
+          "paramCn": "区域管道温度"
+        },
+        {
+          "paramEn": "FWD CAB DUCT TEMPERATURE",
+          "paramCn": "前舱管道温度"
+        },
+        {
+          "paramEn": "CKPT HOT AIR REG VALVE POS",
+          "paramCn": "客舱热空气调节活门位置"
+        },
+        {
+          "paramEn": "FWD CAB HOT AIR REG VALVE POS",
+          "paramCn": "前客舱热空气调节活门位置"
+        },
+        {
+          "paramEn": "AFT CABIN COMP TEMPERATURE",
+          "paramCn": "后舱区域温度"
+        },
+        {
+          "paramEn": "AFT CAB HOT AIR REG VALVE POS",
+          "paramCn": "后客舱热空气调节活门位置"
+        },
+        {
+          "paramEn": "AMBIENT TEMP FLIGHT DECK",
+          "paramCn": "驾驶舱环境温度"
+        },
+        {
+          "paramEn": "AMBIENT TEMP FWD ZONE",
+          "paramCn": "前部区域温度"
+        },
+        {
+          "paramEn": "AMBIENT TEMP AFT ZONE",
+          "paramCn": "后部区域温度"
+        }
+      ]
+    },
+    {
+      "name": "SD-轮页面",
+      "params": [
+        {
+          "paramEn": "Park brake off",
+          "paramCn": "停留刹车关断"
+        },
+        {
+          "paramEn": "Antiskid selector on",
+          "paramCn": "防滞刹车选择接通"
+        },
+        {
+          "paramEn": "BSCU system 1 MON fault",
+          "paramCn": "刹车和转弯控制单元1号系统监控器故障"
+        },
+        {
+          "paramEn": "BSCU system 2 MON fault",
+          "paramCn": "刹车和转弯控制单元2号系统监控器故障"
+        },
+        {
+          "paramEn": "BRAKE1  OVERHEAT",
+          "paramCn": "刹车1过热"
+        },
+        {
+          "paramEn": "BRAKE2  OVERHEAT",
+          "paramCn": "刹车2过热"
+        },
+        {
+          "paramEn": "BRAKE3  OVERHEAT",
+          "paramCn": "刹车3过热"
+        },
+        {
+          "paramEn": "BRAKE4  OVERHEAT",
+          "paramCn": "刹车4过热"
+        },
+        {
+          "paramEn": "BRAKE5  OVERHEAT",
+          "paramCn": "刹车5过热"
+        },
+        {
+          "paramEn": "BRAKE6  OVERHEAT",
+          "paramCn": "刹车6过热"
+        },
+        {
+          "paramEn": "BRAKE7  OVERHEAT",
+          "paramCn": "刹车7过热"
+        },
+        {
+          "paramEn": "BRAKE8  OVERHEAT",
+          "paramCn": "刹车8过热"
+        },
+        {
+          "paramEn": "AUTOBRAKE OFF",
+          "paramCn": "自动刹车断开"
+        },
+        {
+          "paramEn": "AUTOBRAKE NOT FAULT",
+          "paramCn": "自动刹车无故障"
+        },
+        {
+          "paramEn": "Alternate braking",
+          "paramCn": "备用刹车"
+        },
+        {
+          "paramEn": "NOSE WHEEL STEERING INOP",
+          "paramCn": "前起落架转弯不工作"
+        },
+        {
+          "paramEn": "AUTOBRAKE OFF",
+          "paramCn": "自动刹车无故障"
+        },
+        {
+          "paramEn": "AUTOBRAKE NOT FAULT",
+          "paramCn": "备用刹车"
+        },
+        {
+          "paramEn": "Alternate braking",
+          "paramCn": "前起落架转弯不工作"
+        },
+        {
+          "paramEn": "BSCU1 SYS COMMAND FAULT",
+          "paramCn": "刹车转弯控制组件系统1指令故障"
+        },
+        {
+          "paramEn": "BSCU2 SYS COMMAND FAULT",
+          "paramCn": "刹车转弯控制组件系统2指令故障"
+        },
+        {
+          "paramEn": "WHEEL1  BRAKE RELEASE",
+          "paramCn": "轮 1刹车松开"
+        },
+        {
+          "paramEn": "WHEEL2  BRAKE RELEASE",
+          "paramCn": "轮 2刹车松开"
+        },
+        {
+          "paramEn": "WHEEL3  BRAKE RELEASE",
+          "paramCn": "轮 3刹车松开"
+        },
+        {
+          "paramEn": "WHEEL4  BRAKE RELEASE",
+          "paramCn": "轮 4刹车松开"
+        },
+        {
+          "paramEn": "WHEEL5  BRAKE RELEASE",
+          "paramCn": "轮 5刹车松开"
+        },
+        {
+          "paramEn": "WHEEL6  BRAKE RELEASE",
+          "paramCn": "轮 6刹车松开"
+        },
+        {
+          "paramEn": "WHEEL7  BRAKE RELEASE",
+          "paramCn": "轮 7刹车松开"
+        },
+        {
+          "paramEn": "WHEEL8  BRAKE RELEASE",
+          "paramCn": "轮 8刹车松开"
+        },
+        {
+          "paramEn": "BRAKE FAN CTL OFF",
+          "paramCn": "刹车风扇控制关断"
+        },
+        {
+          "paramEn": "DECEL LO RATE ARMED",
+          "paramCn": "低减速率模式已预位"
+        },
+        {
+          "paramEn": "DECEL MED RATE ARMED",
+          "paramCn": "中减速率模式已预位"
+        },
+        {
+          "paramEn": "DECEL MAX RATE ARMED",
+          "paramCn": "高减速率模式已预位"
+        },
+        {
+          "paramEn": "WHEEL1  SPEED LOWER THAN 70kts",
+          "paramCn": "轮1 速度低于70节"
+        },
+        {
+          "paramEn": "WHEEL3  SPEED LOWER THAN 70kts",
+          "paramCn": "轮3 速度低于70节"
+        },
+        {
+          "paramEn": "NWS SELECTOR VALVE FAULT",
+          "paramCn": "前轮转弯选择活门故障"
+        },
+        {
+          "paramEn": "BRK SELECTOR VALVE FAULT",
+          "paramCn": "刹车选择活门故障"
+        },
+        {
+          "paramEn": "DECEL MAX RATE ENGAGED",
+          "paramCn": "高减速率模式已接通"
+        },
+        {
+          "paramEn": "BRAKE 1 TEMP",
+          "paramCn": "刹车1 温度"
+        },
+        {
+          "paramEn": "BRAKE 2 TEMP",
+          "paramCn": "刹车2 温度"
+        },
+        {
+          "paramEn": "BRAKE 3 TEMP",
+          "paramCn": "刹车3 温度"
+        },
+        {
+          "paramEn": "BRAKE 4 TEMP",
+          "paramCn": "刹车4 温度"
+        },
+        {
+          "paramEn": "BRAKE5  TEMP",
+          "paramCn": "刹车5 温度"
+        },
+        {
+          "paramEn": "BRAKE6  TEMP",
+          "paramCn": "刹车6 温度"
+        },
+        {
+          "paramEn": "BRAKE7  TEMP",
+          "paramCn": "刹车7 温度"
+        },
+        {
+          "paramEn": "BRAKE8  TEMP",
+          "paramCn": "刹车8 温度"
+        },
+        {
+          "paramEn": "MAIN WHEEL1  TYRE PESSURE",
+          "paramCn": "1#主轮胎压"
+        },
+        {
+          "paramEn": "MAIN WHEEL2  TYRE PESSURE",
+          "paramCn": "2#主轮胎压"
+        },
+        {
+          "paramEn": "MAIN WHEEL3  TYRE PESSURE",
+          "paramCn": "3#主轮胎压"
+        },
+        {
+          "paramEn": "MAIN WHEEL4  TYRE PESSURE",
+          "paramCn": "4#主轮胎压"
+        },
+        {
+          "paramEn": "MAIN WHEEL5  TYRE PESSURE",
+          "paramCn": "5#主轮胎压"
+        },
+        {
+          "paramEn": "MAIN WHEEL6  TYRE PESSURE",
+          "paramCn": "6#主轮胎压"
+        },
+        {
+          "paramEn": "MAIN WHEEL7  TYRE PESSURE",
+          "paramCn": "7#主轮胎压"
+        },
+        {
+          "paramEn": "MAIN WHEEL8  TYRE PESSURE",
+          "paramCn": "8#主轮胎压"
+        },
+        {
+          "paramEn": "NOSE WHEEL1  TYRE PESSURE",
+          "paramCn": "1#前轮胎压"
+        },
+        {
+          "paramEn": "NOSE WHEEL2  TYRE PESSURE",
+          "paramCn": "2#前轮胎压"
+        }
+      ]
+    },
+    {
+      "name": "SD-门/氧气",
+      "params": [
+        {
+          "paramEn": "BULK CARGO DOOR CLOSED",
+          "paramCn": "散货舱门关闭"
+        },
+        {
+          "paramEn": "LH AVIONICS DOOR CLOSED",
+          "paramCn": "左电子舱门关闭"
+        },
+        {
+          "paramEn": "AFT AVIONICS DOOR CLOSED",
+          "paramCn": "后电子舱门关闭"
+        },
+        {
+          "paramEn": "RH AVIONICS DOOR CLOSED",
+          "paramCn": "右电子舱门关闭"
+        },
+        {
+          "paramEn": "FWD AVIONICS DOOR CLOSED",
+          "paramCn": "前电子舱门关闭"
+        },
+        {
+          "paramEn": "LH FWD CABIN DOOR CLOSED",
+          "paramCn": "左前客舱门关闭"
+        },
+        {
+          "paramEn": "LH FWD CABIN SLIDE ARMED",
+          "paramCn": "左前客舱门预位"
+        },
+        {
+          "paramEn": "LH AFT CABIN DOOR CLOSED",
+          "paramCn": "左后客舱门关闭"
+        },
+        {
+          "paramEn": "LH AFT CABIN SLIDE ARMED",
+          "paramCn": "左后客舱门预位"
+        },
+        {
+          "paramEn": "LH FWD EXIT DOOR CLOSED",
+          "paramCn": "左前出口门关闭"
+        },
+        {
+          "paramEn": "LH FWD EXIT SLIDE A320=DISARM A321=ARMED",
+          "paramCn": "左前出口门预位"
+        },
+        {
+          "paramEn": "LH AFT EXIT DOOR CLOSED",
+          "paramCn": "左后出口门关闭"
+        },
+        {
+          "paramEn": "LH AFT EXIT SLIDE A320=DISARM A321=ARMED",
+          "paramCn": "左后出口门预位"
+        },
+        {
+          "paramEn": "RH FWD CABIN DOOR CLOSED",
+          "paramCn": "右前客舱门关闭"
+        },
+        {
+          "paramEn": "RH FWD CABIN SLIDE ARMED",
+          "paramCn": "右前客舱门预位"
+        },
+        {
+          "paramEn": "RH AFT CABIN DOOR",
+          "paramCn": "右后客舱门"
+        },
+        {
+          "paramEn": "RH AFT CABIN SLIDE ARMED",
+          "paramCn": "右后客舱门预位"
+        },
+        {
+          "paramEn": "RH FWD EMERG EXIT DOOR",
+          "paramCn": "右前应急门"
+        },
+        {
+          "paramEn": "RH FWD EXIT SLIDE",
+          "paramCn": "右前出口门预位"
+        },
+        {
+          "paramEn": "RH AFT EMERG EXIT DOOR",
+          "paramCn": "右后应急门"
+        },
+        {
+          "paramEn": "RH AFT EXIT SLIDE",
+          "paramCn": "右后出口门预位"
+        },
+        {
+          "paramEn": "OXYGEN P/B OFF",
+          "paramCn": "氧气按钮关断"
+        },
+        {
+          "paramEn": "OXYGEN LOW PRESSURE",
+          "paramCn": "氧气低压力"
+        },
+        {
+          "paramEn": "AIRSTAIRS DOOR CLOSED",
+          "paramCn": "登机梯门关闭"
+        }
+      ]
+    },
+    {
+      "name": "SD-飞控",
+      "params": [
+        {
+          "paramEn": "Rudder Position",
+          "paramCn": "方向舵位置"
+        },
+        {
+          "paramEn": "Displayed rudder position",
+          "paramCn": "方向舵显示位置"
+        },
+        {
+          "paramEn": "RUDDER TRAVEL COMMAND",
+          "paramCn": "方向舵行程指令"
+        }
+      ]
+    }
+  ]
+}

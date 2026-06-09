@@ -1,0 +1,317 @@
+.sd-page {
+  background: #f0f2f5;
+  color: #333;
+  min-height: calc(100vh - 120px);
+  padding: 20px;
+}
+
+.sd-page--embedded {
+  background: transparent;
+  min-height: 0;
+  padding: 0;
+}
+
+.sd-page--embedded .sd-controls {
+  margin-bottom: 16px;
+}
+
+.sd-page--embedded .sd-grid {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+/* 嵌入到数据可视化页时：所有仪表固定同一高度（以第一块为准） */
+.sd-page--embedded .sd-panel {
+  display: flex;
+  flex-direction: column;
+  /* 接近正方形：按卡片宽度比例决定高度 */
+  aspect-ratio: 1 / 1;
+  min-height: 600px;
+}
+
+.sd-page--embedded .sd-panel-body {
+  flex: 1;
+  min-height: 0;
+}
+
+.sd-page--embedded .engine-sd,
+.sd-page--embedded .bleed-sd,
+.sd-page--embedded .fuel-sd,
+.sd-page--embedded .elec-sd,
+.sd-page--embedded .hyd-sd,
+.sd-page--embedded .apu-sd,
+.sd-page--embedded .cond-sd,
+.sd-page--embedded .door-oxy-sd,
+.sd-page--embedded .wheel-sd,
+.sd-page--embedded .fctl-sd,
+.sd-page--embedded .cab-press-sd {
+  max-width: none !important;
+  overflow: visible !important;
+  height: 100%;
+}
+
+.sd-page--embedded .sd-panel-body svg {
+  width: 100%;
+  height: 100%;
+}
+
+.sd-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  align-items: flex-end;
+  margin-bottom: 20px;
+  padding: 16px 20px;
+  background: #fff;
+  border: 1px solid #e8e8e8;
+  border-radius: 8px;
+}
+
+.sd-control-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.sd-control-group label {
+  font-size: 12px;
+  color: #595959;
+}
+
+.sd-instrument-checkboxes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 20px;
+}
+
+.sd-check-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  color: #262626;
+  cursor: pointer;
+}
+
+.sd-check-item input {
+  accent-color: #1890ff;
+  cursor: pointer;
+}
+
+.sd-select-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.sd-btn {
+  padding: 6px 14px;
+  border: 1px solid #91d5ff;
+  border-radius: 6px;
+  background: transparent;
+  color: #1890ff;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.sd-btn:hover {
+  background: #e6f7ff;
+}
+
+.sd-refresh-select {
+  width: 120px;
+  height: 32px;
+  padding: 0 10px;
+  background: #fff;
+  border: 1px solid #d9d9d9;
+  border-radius: 6px;
+  color: #262626;
+  font-size: 13px;
+}
+
+.sd-refresh-select option {
+  background: #fff;
+  color: #262626;
+}
+
+.sd-empty {
+  padding: 48px;
+  text-align: center;
+  color: #8c8c8c;
+  font-size: 15px;
+  background: #fff;
+  border: 1px dashed #d9d9d9;
+  border-radius: 8px;
+}
+
+.sd-grid {
+  display: grid;
+  gap: 16px;
+}
+
+.sd-panel {
+  background: #fff;
+  border: 1px solid #e8e8e8;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.sd-panel-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 16px;
+  background: #fafafa;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.sd-panel-title {
+  font-size: 14px;
+  font-weight: 600;
+  color: #1890ff;
+}
+
+.sd-panel-subtitle {
+  font-size: 12px;
+  color: #595959;
+}
+
+.sd-panel-body {
+  position: relative;
+  min-height: 250px;
+  padding: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.sd-panel-img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  max-height: 320px;
+  object-fit: contain;
+}
+
+.sd-panel-placeholder {
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  min-height: 180px;
+  background: #fafafa;
+  border: 1px dashed #d9d9d9;
+  border-radius: 6px;
+  color: #8c8c8c;
+}
+
+.sd-panel-placeholder.visible {
+  display: flex;
+}
+
+.sd-placeholder-icon {
+  font-size: 36px;
+  opacity: 0.6;
+}
+
+.sd-placeholder-text {
+  font-size: 16px;
+  font-weight: 500;
+  color: #595959;
+}
+
+.sd-placeholder-hint {
+  font-size: 12px;
+  color: #8c8c8c;
+}
+
+.sd-placeholder-tick {
+  font-size: 11px;
+  color: #1890ff;
+}
+
+/* 发动机 / 引气 SVG 仪表：去内边距、深色融入面板 */
+.sd-panel-body--engine-sd,
+.sd-panel-body--bleed-sd,
+.sd-panel-body--fuel-sd,
+.sd-panel-body--elec-sd,
+.sd-panel-body--hyd-sd,
+.sd-panel-body--apu-sd,
+.sd-panel-body--cond-sd,
+.sd-panel-body--door-oxy-sd,
+.sd-panel-body--wheel-sd,
+.sd-panel-body--fctl-sd,
+.sd-panel-body--cab-press-sd {
+  padding: 0;
+  background: #0a0a0a;
+  min-height: 0;
+}
+
+.sd-panel--engine-sd .sd-panel-body,
+.sd-panel--bleed-sd .sd-panel-body,
+.sd-panel--fuel-sd .sd-panel-body,
+.sd-panel--elec-sd .sd-panel-body,
+.sd-panel--hyd-sd .sd-panel-body,
+.sd-panel--apu-sd .sd-panel-body,
+.sd-panel--cond-sd .sd-panel-body,
+.sd-panel--door-oxy-sd .sd-panel-body,
+.sd-panel--wheel-sd .sd-panel-body,
+.sd-panel--fctl-sd .sd-panel-body,
+.sd-panel--cab-press-sd .sd-panel-body {
+  align-items: stretch;
+  justify-content: stretch;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.sd-mock-hint {
+  min-width: 220px;
+}
+
+.sd-mock-pill {
+  display: inline-block;
+  margin-top: 4px;
+  padding: 4px 10px;
+  border-radius: 6px;
+  font-size: 12px;
+  max-width: 360px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.sd-mock-pill--pending {
+  background: #fff7e6;
+  border: 1px solid #ffd591;
+  color: #ad6800;
+}
+
+.sd-mock-pill--ok {
+  background: #f6ffed;
+  border: 1px solid #b7eb8f;
+  color: #389e0d;
+}
+
+.sd-mock-pill--error {
+  background: #fff2f0;
+  border: 1px solid #ffccc7;
+  color: #cf1322;
+}
+
+.sd-mock-tip {
+  display: block;
+  margin-top: 4px;
+  font-size: 11px;
+  color: #8c8c8c;
+}

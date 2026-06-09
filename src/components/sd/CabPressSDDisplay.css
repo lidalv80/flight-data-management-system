@@ -1,0 +1,48 @@
+.cab-press-sd {
+  --sd-bg: #000000;
+  --sd-green: #00ff00;
+  --sd-white: #ffffff;
+  --sd-cyan: #00ffff;
+  --sd-amber: #ff8000;
+  --sd-red: #ff3333;
+  font-family: 'B612 Mono', 'B612', ui-monospace, monospace;
+  background: var(--sd-bg);
+  color: var(--sd-green);
+}
+
+.cab-press-sd svg text {
+  font-family: 'B612 Mono', 'B612', ui-monospace, monospace;
+}
+
+.cab-press-sd .sd-arc {
+  stroke: var(--sd-white);
+  fill: none;
+}
+
+.cab-press-sd .sd-label-w {
+  fill: var(--sd-white);
+}
+
+.cab-press-sd .sd-val-green {
+  fill: var(--sd-green);
+}
+
+.cab-press-sd .sd-val-amber {
+  fill: var(--sd-amber);
+}
+
+.cab-press-sd .sd-unit-cyan {
+  fill: var(--sd-cyan);
+}
+
+.cab-press-sd .sd-line-green {
+  stroke: var(--sd-green);
+}
+
+.cab-press-sd .sd-limit-red {
+  stroke: var(--sd-red);
+}
+
+.cab-press-sd .sd-invalid {
+  fill: var(--sd-amber);
+}

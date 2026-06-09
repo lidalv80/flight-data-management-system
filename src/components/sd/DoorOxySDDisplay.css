@@ -1,0 +1,62 @@
+.door-oxy-sd {
+  --sd-bg: #000000;
+  --sd-green: #00ff00;
+  --sd-white: #ffffff;
+  --sd-cyan: #00ffff;
+  --sd-amber: #ff8000;
+  font-family: 'B612 Mono', 'B612', ui-monospace, monospace;
+  background: var(--sd-bg);
+  color: var(--sd-green);
+}
+
+.door-oxy-sd svg text {
+  font-family: 'B612 Mono', 'B612', ui-monospace, monospace;
+}
+
+.door-oxy-sd .sd-arc {
+  stroke: var(--sd-white);
+  fill: none;
+}
+
+.door-oxy-sd .sd-label-w {
+  fill: var(--sd-white);
+}
+
+.door-oxy-sd .sd-val-green {
+  fill: var(--sd-green);
+}
+
+.door-oxy-sd .sd-val-amber {
+  fill: var(--sd-amber);
+}
+
+.door-oxy-sd .sd-unit-cyan {
+  fill: var(--sd-cyan);
+}
+
+.door-oxy-sd .sd-line-green {
+  stroke: var(--sd-green);
+}
+
+.door-oxy-sd .sd-invalid {
+  fill: var(--sd-amber);
+}
+
+.door-oxy-sd .door-fill-ok {
+  fill: rgba(0, 255, 0, 0.35);
+  stroke: #00ff00;
+  stroke-width: 1.1;
+}
+
+.door-oxy-sd .door-fill-warn {
+  fill: rgba(255, 128, 0, 0.35);
+  stroke: #ff8000;
+  stroke-width: 1.1;
+}
+
+.door-oxy-sd .door-slide-w {
+  fill: #ffffff;
+  font-size: 6px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}

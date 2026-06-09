@@ -1,0 +1,43 @@
+.fuel-sd {
+  --sd-bg: #000000;
+  --sd-green: #00ff00;
+  --sd-white: #ffffff;
+  --sd-cyan: #00ffff;
+  --sd-amber: #ff8000;
+  font-family: 'B612 Mono', 'B612', ui-monospace, monospace;
+  background: var(--sd-bg);
+  color: var(--sd-green);
+}
+
+.fuel-sd svg text {
+  font-family: 'B612 Mono', 'B612', ui-monospace, monospace;
+}
+
+.fuel-sd .sd-arc {
+  stroke: var(--sd-white);
+  fill: none;
+}
+
+.fuel-sd .sd-label-w {
+  fill: var(--sd-white);
+}
+
+.fuel-sd .sd-val-green {
+  fill: var(--sd-green);
+}
+
+.fuel-sd .sd-val-amber {
+  fill: var(--sd-amber);
+}
+
+.fuel-sd .sd-unit-cyan {
+  fill: var(--sd-cyan);
+}
+
+.fuel-sd .sd-line-green {
+  stroke: var(--sd-green);
+}
+
+.fuel-sd .sd-invalid {
+  fill: var(--sd-amber);
+}

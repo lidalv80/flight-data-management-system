@@ -1,0 +1,66 @@
+.fctl-sd {
+  --sd-bg: #000000;
+  --sd-green: #00ff00;
+  --sd-white: #ffffff;
+  --sd-cyan: #00ffff;
+  --sd-amber: #ff8000;
+  font-family: 'B612 Mono', 'B612', ui-monospace, monospace;
+  background: var(--sd-bg);
+  color: var(--sd-green);
+}
+
+.fctl-sd svg text {
+  font-family: 'B612 Mono', 'B612', ui-monospace, monospace;
+}
+
+.fctl-sd .sd-arc {
+  stroke: var(--sd-white);
+  fill: none;
+}
+
+.fctl-sd .sd-label-w {
+  fill: var(--sd-white);
+}
+
+.fctl-sd .sd-val-green {
+  fill: var(--sd-green);
+}
+
+.fctl-sd .sd-val-amber {
+  fill: var(--sd-amber);
+}
+
+.fctl-sd .sd-unit-cyan {
+  fill: var(--sd-cyan);
+}
+
+.fctl-sd .sd-line-green {
+  stroke: var(--sd-green);
+}
+
+.fctl-sd .sd-invalid {
+  fill: var(--sd-amber);
+}
+
+.fctl-sd .fc-spoiler-bar {
+  fill: rgba(0, 255, 0, 0.45);
+  stroke: #00ff00;
+  stroke-width: 0.8;
+}
+
+.fctl-sd .fc-spoiler-bar--dim {
+  fill: rgba(80, 80, 80, 0.5);
+  stroke: #666666;
+}
+
+.fctl-sd .fc-avail-ok {
+  fill: #00ff00;
+  font-size: 7px;
+  font-weight: 700;
+}
+
+.fctl-sd .fc-avail-bad {
+  fill: #ff8000;
+  font-size: 7px;
+  font-weight: 700;
+}

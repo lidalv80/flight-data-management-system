@@ -1,0 +1,68 @@
+.hyd-sd {
+  --sd-bg: #000000;
+  --sd-green: #00ff00;
+  --sd-white: #ffffff;
+  --sd-cyan: #00ffff;
+  --sd-amber: #ff8000;
+  font-family: 'B612 Mono', 'B612', ui-monospace, monospace;
+  background: var(--sd-bg);
+  color: var(--sd-green);
+}
+
+.hyd-sd svg text {
+  font-family: 'B612 Mono', 'B612', ui-monospace, monospace;
+}
+
+.hyd-sd .sd-label-w {
+  fill: var(--sd-white);
+}
+
+.hyd-sd .sd-val-green {
+  fill: var(--sd-green);
+}
+
+.hyd-sd .sd-val-amber {
+  fill: var(--sd-amber);
+}
+
+.hyd-sd .sd-unit-cyan {
+  fill: var(--sd-cyan);
+}
+
+.hyd-sd .sd-line-green {
+  stroke: var(--sd-green);
+}
+
+.hyd-sd .sd-arc {
+  stroke: var(--sd-white);
+  fill: none;
+}
+
+.hyd-sd .sd-invalid {
+  fill: var(--sd-amber);
+}
+
+.hyd-sd .hyd-sys-green {
+  fill: var(--sd-green);
+}
+
+.hyd-sd .hyd-sys-blue {
+  fill: #00ccff;
+}
+
+.hyd-sd .hyd-sys-yellow {
+  fill: #ffff00;
+}
+
+.hyd-sd .hyd-ptu-lbl-on {
+  fill: var(--sd-green);
+}
+
+.hyd-sd .hyd-ptu-lbl-off {
+  fill: #a3a3a3;
+}
+
+/** 底栏标签保持白色，数值与单位同绿（贴近参考 HYD） */
+.hyd-sd .hyd-footer-lbl {
+  fill: var(--sd-white);
+}
