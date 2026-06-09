@@ -3,27 +3,26 @@ node_modules/
 dmc/node_modules/
 
 # Build output
+build/
 dist/
 dmc/dist/
 
-# Environment (keep .env.development for local mock API config)
+# Local env & secrets
 .env
-.env.local
 .env.*.local
 
-# Editor / OS
-.vscode/
-.idea/
-*.swp
-*.swo
+# Logs & cache
+*.log
+npm-debug.log*
 .DS_Store
 Thumbs.db
 
-# Logs
-*.log
-npm-debug.log*
+# Editor / IDE
+.idea/
+.vscode/*
+!.vscode/extensions.json
 
-# Vite cache
+# Vite
 .vite/
 
 # Test coverage
